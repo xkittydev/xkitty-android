@@ -1,0 +1,20 @@
+xkitty VPN includes the unmodified AndroidLibXrayLite v26.12.2 library
+(classes.jar and four Android libgojni.so binaries from the pinned AAR).
+AndroidLibXrayLite is licensed under GNU LGPL v3.
+https://github.com/2dust/AndroidLibXrayLite/tree/v26.12.2
+https://github.com/2dust/AndroidLibXrayLite/releases/tag/v26.12.2
+
+The library embeds Xray-core at commit 676eaf66f8f0, under MPL 2.0.
+https://github.com/XTLS/Xray-core/tree/676eaf66f8f0
+
+The accompanying xkitty source archive contains source snapshots of the module
+and core, their dependency manifests and upstream build instructions. To relink
+the application against a modified compatible library, build a replacement AAR
+and pass -CoreArchive and -CoreSha256 to the included build.ps1. The Android
+installation must be signed with a key matching the installed package, or the
+modified release can be installed after removing the existing package.
+The display typeface is a static subset of Oswald Bold supplied under the SIL
+Open Font License 1.1. See Oswald-OFL.txt. The dotted background is derived
+from Natural Earth public domain map data.
+The animated map uses Natural Earth v5.1.2 Admin 0 Countries at 1:110m.
+https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/

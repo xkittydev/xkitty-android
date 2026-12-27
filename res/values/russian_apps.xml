@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="russian_app_packages" translatable="false">
+        <item>ru.sberbankmobile</item>
+        <item>ru.sberbank_sbbol</item>
+        <item>com.idamob.tinkoff.android</item>
+        <item>ru.tbank.online</item>
+        <item>ru.tinkoff.investing</item>
+        <item>ru.tinkoff.sme</item>
+        <item>ru.alfabank.mobile.android</item>
+        <item>ru.vtb24.mobilebanking.android</item>
+        <item>ru.vtb.invest</item>
+        <item>logo.com.mbanking</item>
+        <item>ru.gazprombank.android.mobilebank.app</item>
+        <item>ru.sovcomcard.halva.v1</item>
+        <item>ru.rshb.dbo</item>
+        <item>ru.raiffeisennews</item>
+        <item>ru.mts.bank</item>
+        <item>ru.otpbank.mobile</item>
+        <item>ru.ozon.fintech.finance</item>
+        <item>com.yandex.bank</item>
+        <item>ru.nspk.mirpay</item>
+        <item>ru.nspk.sbpay</item>
+        <item>ru.yoo.money</item>
+        <item>ru.rostel</item>
+        <item>com.uip.gosuslugi2</item>
+        <item>ru.gosuslugi.goskey</item>
+        <item>com.gnivts.selfemployed</item>
+        <item>ru.vk.store</item>
+        <item>com.vkontakte.android</item>
+        <item>com.vk.im</item>
+        <item>com.vk.vkvideo</item>
+        <item>ru.yandex.taxi</item>
+        <item>ru.yandex.yandexmaps</item>
+        <item>ru.yandex.yandexnavi</item>
+        <item>ru.beru.android</item>
+        <item>ru.ozon.app.android</item>
+        <item>com.wildberries.ru</item>
+        <item>com.avito.android</item>
+        <item>ru.dublgis.dgismobile</item>
+        <item>ru.mts.mymts</item>
+        <item>ru.beeline.services</item>
+        <item>ru.tele2.mytele2</item>
+        <item>ru.kinopoisk</item>
+    </string-array>
+</resources>
